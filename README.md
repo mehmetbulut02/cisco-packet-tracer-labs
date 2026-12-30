@@ -214,6 +214,6 @@ Each lab was validated using standard Cisco IOS `show` and connectivity commands
 1. Install **Cisco Packet Tracer** (v8.x or newer recommended).
 2. Clone this repository:
    ```bash
-   git clone https://github.com/<mehmetbulut02>/cisco-packet-tracer-labs.git
+   git clone https://github.com/mehmetbulut02/cisco-packet-tracer-labs.git
    ```
 3. Open any `.pkt` file in Cisco Packet Tracer to inspect the running configurations (`show running-config`) and test end-to-end connectivity.
